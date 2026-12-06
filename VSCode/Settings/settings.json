@@ -43,6 +43,6 @@
     "workbench.colorTheme": "Catppuccin Mocha",
     "workbench.iconTheme": "catppuccin-mocha",
     "vscode-pets.theme": "forest",
-    "settingsSync.ignoredSettings": [],
+    "settingsSync.ignoredSettings": []
 }
 
