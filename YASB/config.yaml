@@ -105,11 +105,11 @@ widgets:
     options:
       label: "<span>{icon}</span> {temp}"
       label_alt: "{location}: Min {min_temp}, Max {max_temp}, Humidity {humidity}"
-      api_key:  # Get your free API key from https://www.weatherapi.com/
+      api_key: 056ec36bd92b4b72a44153044261012 # Get your free API key from https://www.weatherapi.com/
       update_interval: 600
       hide_decimal: true
       tooltip: false
-      location:  # You can use "USA Los Angeles 90006" {COUNTRY CITY ZIP_CODE}, or just city.
+      location: USA Los Angeles 90006 # You can use "USA Los Angeles 90006" {COUNTRY CITY ZIP_CODE}, or just city.
       callbacks:
         on_left: "toggle_card"
       icons:
@@ -169,7 +169,7 @@ widgets:
     options:
       label: "<span>\udb80\udd1b</span>"
       image_path:
-       - 
+       - "C:\\wallpapers"
        # - "C:\\Users\\USERNAME\\OneDrive\\画像\\Saved Pictures\\Wallpapers\\cosmic_princess_kaguya_wallpaper\\cosmic_princess_kaguya_wallpaper"
       change_automatically: false # Automatically change wallpaper
       update_interval: 60 # If change_automatically is true, update interval in seconds
