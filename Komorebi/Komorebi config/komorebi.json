@@ -7,10 +7,10 @@
   "default_container_padding": 2,
   "border": true,
   "border-implementation": "Native",
-  "boarder_style": "System",
+  "border_style": "System",
   "border_width": 3,
   "border_offset": 0,
-  "boarder_colors": {
+  "border_colors": {
     "single": "#89b4fa",
     "stack": "#89b4fa",
     "floating": "#89b4fa",
